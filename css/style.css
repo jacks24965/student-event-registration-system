@@ -1,0 +1,470 @@
+/* =============================================
+   Student Event Registration System - Styles
+   ============================================= */
+
+/* --- Reset & Base --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a { color: #2563eb; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* --- Header / Navbar --- */
+.navbar {
+    background: linear-gradient(135deg, #1e3a5f, #2563eb);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar .brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.navbar nav a {
+    color: rgba(255,255,255,0.9);
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar nav a:hover { color: #fff; text-decoration: none; }
+
+/* --- Container --- */
+.container {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Page Title --- */
+.page-title {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.page-title h1 {
+    font-size: 2rem;
+    color: #1e3a5f;
+    margin-bottom: 0.3rem;
+}
+
+.page-title p {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* --- Event Cards Grid --- */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.event-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.event-card .card-header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    padding: 1.2rem 1.4rem;
+}
+
+.event-card .card-header h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.2rem;
+}
+
+.event-card .card-body {
+    padding: 1.2rem 1.4rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.event-card .detail {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.92rem;
+    color: #555;
+}
+
+.event-card .detail .label {
+    font-weight: 600;
+    color: #333;
+    min-width: 70px;
+}
+
+.event-card .description {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0.8rem 0;
+    flex: 1;
+}
+
+.event-card .card-footer {
+    padding: 0 1.4rem 1.4rem;
+}
+
+.event-card .fee-display {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 0.7rem;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    text-align: center;
+}
+
+.btn:active { transform: scale(0.97); }
+
+.btn-primary {
+    background: #2563eb;
+    color: #fff;
+}
+
+.btn-primary:hover { background: #1d4ed8; text-decoration: none; }
+
+.btn-success {
+    background: #16a34a;
+    color: #fff;
+}
+
+.btn-success:hover { background: #15803d; }
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #333;
+}
+
+.btn-secondary:hover { background: #d1d5db; }
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* --- Form Styles --- */
+.form-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.form-group label .required {
+    color: #dc2626;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    border: 2px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+.form-group .error-msg {
+    color: #dc2626;
+    font-size: 0.82rem;
+    margin-top: 0.3rem;
+    display: none;
+}
+
+.form-group input.input-error,
+.form-group select.input-error {
+    border-color: #dc2626;
+}
+
+/* --- Fee Summary Box --- */
+.fee-summary {
+    background: #f0f7ff;
+    border: 2px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.fee-summary .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+.fee-summary .row.total {
+    border-top: 2px solid #bfdbfe;
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #1e3a5f;
+}
+
+/* --- Confirmation Page --- */
+.confirmation-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 2.5rem;
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.confirmation-card .check-icon {
+    font-size: 4rem;
+    color: #16a34a;
+    margin-bottom: 1rem;
+}
+
+.confirmation-card h2 {
+    color: #1e3a5f;
+    margin-bottom: 0.5rem;
+}
+
+.confirmation-card p {
+    color: #666;
+    margin-bottom: 0.4rem;
+}
+
+.confirmation-card .details {
+    text-align: left;
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 1.2rem;
+    margin: 1.5rem 0;
+}
+
+.confirmation-card .details .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.92rem;
+}
+
+.confirmation-card .details .row:last-child {
+    border-bottom: none;
+}
+
+.confirmation-card .details .row .label {
+    font-weight: 600;
+    color: #555;
+}
+
+.confirmation-card .btn-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+/* --- Admin Table --- */
+.table-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.table-card .table-header {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 1rem 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.table-card .table-header h2 {
+    font-size: 1.2rem;
+}
+
+.table-card .table-header .count {
+    background: rgba(255,255,255,0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.reg-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.reg-table th {
+    background: #f1f5f9;
+    padding: 0.8rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.reg-table td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.92rem;
+    color: #333;
+}
+
+.reg-table tr:hover td {
+    background: #f8fafc;
+}
+
+.reg-table tr:last-child td {
+    border-bottom: none;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* --- Toast / Alert --- */
+.toast {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: #fff;
+    border-left: 4px solid #16a34a;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    padding: 1rem 1.5rem;
+    z-index: 1000;
+    animation: slideIn 0.3s ease;
+    max-width: 400px;
+}
+
+.toast.error {
+    border-left-color: #dc2626;
+}
+
+.toast h4 { margin-bottom: 0.3rem; color: #333; }
+.toast p { margin: 0; font-size: 0.9rem; color: #666; }
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* --- Empty State --- */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #999;
+}
+
+.empty-state h3 { margin-bottom: 0.5rem; color: #666; }
+
+/* --- Stats Bar --- */
+.stats-bar {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 1rem 1.5rem;
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+}
+
+.stat-box .stat-number {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.stat-box .stat-label {
+    font-size: 0.82rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* --- Footer --- */
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #999;
+    font-size: 0.85rem;
+    margin-top: 2rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+    .navbar { flex-direction: column; gap: 0.5rem; }
+    .navbar nav { margin-left: 0; }
+    .events-grid { grid-template-columns: 1fr; }
+    .form-card { padding: 1.2rem; }
+    .btn-group { flex-direction: column; }
+    .stats-bar { flex-direction: column; }
+}
